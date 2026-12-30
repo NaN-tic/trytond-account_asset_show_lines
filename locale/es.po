@@ -9,3 +9,11 @@ msgstr "Líneas de activo"
 msgctxt "model:ir.ui.menu,name:menu_asset_lines"
 msgid "Asset Lines"
 msgstr "Líneas de activo"
+
+msgctxt "field:account.asset.line,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "model:ir.rule.group,name:rule_group_asset_lines_companies"
+msgid "User in companies"
+msgstr "Usuario en las empresas"
